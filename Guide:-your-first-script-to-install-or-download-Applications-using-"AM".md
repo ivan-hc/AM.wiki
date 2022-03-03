@@ -222,7 +222,7 @@ I have chosen "Inkscape" for this example, but there are a lot of projects that 
 DISCLAIMER, I know that LibreOffice Daily has its own .zsync file, but this was the faster way I've found when the main server had problems.
 
 #### Example3, AppImages with zsync
-In this example, I have to download a nore recent version of the *.zsync file available (line 5) to update, this will be moved to the main directory (line 7) and will be executed (9) near the AppImage (named only $APP, I don't use the .AppImage extension to made them more similar to a binary), any eventually generated "zs-old" or ".part" file will be removed (line 10):
+In this example, I have to download a more recent version of the *.zsync file available (line 5) to update, this will be moved to the main directory (line 7) and will be executed (9) near the AppImage (named only $APP, I don't use the .AppImage extension to made them more similar to a binary), any eventually generated "zs-old" or ".part" file will be removed (line 10):
  
     #!/bin/sh
     cd /opt/$APP

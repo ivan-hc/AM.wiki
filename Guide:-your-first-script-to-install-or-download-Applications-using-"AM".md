@@ -242,3 +242,72 @@ In this example we have our custom `appimageupdatetool` renamed `updater` that u
     chmod a+x /opt/audacity/audacity
     rm -R -f /opt/audacity/*zs-old && rm -R -f /opt/audacity/*.part
 
+# 7) Create the launcher (and the icon)
+Now that we have the program in `/opt/$APP` and the link in `$PATH` (i.e. `/usr/local/bin`) we now need to run it.
+For GUI applications, what we need is a simple launcher to be placed in `/usr/share/application` that allows us to run the program from the application menu.
+
+A simple *.desktop file that use an icon placed in /opt/$APP looks like this:
+
+   [Desktop Entry]
+   Name=$APP
+   Exec=$APP
+   Comment=
+   Icon=/opt/$APP/$APP.png
+   Type=Application
+   Categories=Utility;
+
+If you want that your icon changes the theme, it must be placed in `/usr/share/pixmaps`, and the launcher will look like this:
+
+   [Desktop Entry]
+   Name=$APP
+   Exec=$APP
+   Comment=
+   Icon=$APP
+   Type=Application
+   Categories=Utility;
+
+You can place the icon wherever you want, the most important thing is that i must be listed in /opt/$APP/remove (see STEP 2).
+
+If you have the original launcher of the application, remember to edit it the way it cannot go in conflict with any existing installation of the same software.
+
+To place the launcher into the script, replace the word "LAUNCHER" with the content of the .desktop file you want to create:
+
+    echo "LAUNCHER" >> /usr/share/applications/$APP.desktop
+
+Optionally, if you've not placed a command before (for example in the STEP 4 during the compiling of a program), wou can download the icon in /opt/$APP this way:
+
+    wget https://SITE/TO/THE/ICON.png -O /opt/$APP/$APP.png
+
+# 8) Permissions
+Finally, to use the `-u` option without root privileges and without the `sudo` command, give the right privileges to the current user:
+
+    currentuser=$(who | awk '{print $1}')
+    chown -R $currentuser /opt/$APP
+
+Now you can do whatever you want in that directory.
+
+# 9) Add a message
+This part is basically useless since I entered the `am -a $PROGRAM` command at the end of each installation (option that shows anything you need to know about the program, including links). If you want, replace the word "MESSAGE" here...
+
+    echo '
+
+    MESSAGE 
+
+    '
+
+...with something like this...
+
+    '
+
+     "AM" Application Manager is provide by Ivan Alex HC
+
+    SITE: https://github.com/ivan-hc/AM-application-manager 
+
+    '
+
+# Conclusions 
+I know I haven't written the most comprehensive and technical guide one would expect from a developer, but I'm not a true developer, I'm just an amateur. I wrote "AM" just for fun, but I'm not a programming expert. I wrote this guide with the intention of helping those with limited programming knowledge, like me (at least one year ago), in a language that can be as simple and elementary as possible.
+
+I hope you enjoyed the reading, my project and anything I'm trying to do for the community.
+
+I hope you enjoy and join the "AM" project. :smile: 

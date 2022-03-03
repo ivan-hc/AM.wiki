@@ -25,8 +25,8 @@ This part is the most important because we must be ready to remove everything th
 
     echo '#!/bin/sh' >> /opt/$APP/remove
     echo "rm -R -f /usr/share/applications/$APP.desktop /opt/$APP /usr/local/bin/$APP" >> /opt/$APP/remove
-In this script abowe we have a launcher `$APP.desktop` in `/usr/share/applications`, a link `$APP` in `/usr/local/bin` and obviusly the directory `$APP` we have created in /opt (see STEP 1).
-Made the `remove` script executable:
+In this script above we have a launcher `$APP.desktop` in `/usr/share/applications`, a link `$APP` in `/usr/local/bin` and obviusly the directory `$APP` we have created in /opt (see STEP 1).
+Make the `remove` script executable:
 
     chmod a+x /opt/$APP/remove
 From now, in case you wanto to uninstall the program or solve a broken installation with your script, it is possible to execute the `remove` script with the `am -r $YOUR-APP` or the `sudo /opt/$YOUR-APP/remove` commands.

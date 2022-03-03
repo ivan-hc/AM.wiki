@@ -150,6 +150,7 @@ Here are some examples.
 
 #### Example1, check version from a binary (Brave Browser)
 In this script we have to compare the version of the binary (line 1) fith the one available on a website (line 2 and 3):
+
     #!/bin/sh
     version=$(exec /opt/'$APP'/brave --version | grep -Eo "[+-]?[0-9]+([.][0-9]+)?+[+-]?[0-9]+([.][0-9]+)?")
     url="https://brave.updatestar.com/"
@@ -175,6 +176,7 @@ In this script we have to compare the version of the binary (line 1) fith the on
 
 #### Example2, version from a file (Inkscape)
 In this example, the version was previously printed in a /opt/$APP/version file we have created in the STEP 4 (line 2), it will be compared with the one available on the main site of the project (lines 3 and 4): 
+
     #!/bin/sh
     version0=$(cat /opt/inkscape/version)
     url='curl -fsJL https://inkscape.org/release/  | grep "<title>" | grep -o -e "[0-9.]*'

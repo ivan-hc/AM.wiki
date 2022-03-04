@@ -273,7 +273,7 @@ If you want that your icon changes the theme, it must be placed in `/usr/share/p
     Type=Application
     Categories=Utility;
 
-You can place the icon wherever you want, the most important thing is that i must be listed in /opt/$APP/remove (see STEP 2).
+You can place the icon wherever you want, the most important thing is that it must be listed in the /opt/$APP/remove script (see STEP 2).
 
 If you have the original launcher of the application, remember to edit it the way it cannot go in conflict with any existing installation of the same software.
 

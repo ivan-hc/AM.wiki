@@ -242,6 +242,7 @@ In this example, I have to download a more recent version of the *.zsync file av
 
 #### Example4, appimageupdatetool to update AppImages (Audacity)
 In this example we have our custom `appimageupdatetool` renamed `updater` that uses the `-O` option to update the program (line 3), this will generate eventually a *.part or *.zs-old file that will be removed at the end of the process (line 5), while the new one must be made executable (line 4).
+
     #!/bin/sh
     cd /opt/audacity
     ./updater -O ./audacity

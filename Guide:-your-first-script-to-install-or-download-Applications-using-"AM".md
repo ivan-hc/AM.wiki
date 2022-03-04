@@ -255,23 +255,23 @@ For GUI applications, what we need is a simple launcher to be placed in `/usr/sh
 
 A simple *.desktop file that use an icon placed in /opt/$APP looks like this:
 
-   [Desktop Entry]
-   Name=$APP
-   Exec=$APP
-   Comment=
-   Icon=/opt/$APP/$APP.png
-   Type=Application
-   Categories=Utility;
+    [Desktop Entry]
+    Name=$APP
+    Exec=$APP
+    Comment=
+    Icon=/opt/$APP/$APP.png
+    Type=Application
+    Categories=Utility;
 
 If you want that your icon changes the theme, it must be placed in `/usr/share/pixmaps`, and the launcher will look like this:
 
-   [Desktop Entry]
-   Name=$APP
-   Exec=$APP
-   Comment=
-   Icon=$APP
-   Type=Application
-   Categories=Utility;
+    [Desktop Entry]
+    Name=$APP
+    Exec=$APP
+    Comment=
+    Icon=$APP
+    Type=Application
+    Categories=Utility;
 
 You can place the icon wherever you want, the most important thing is that i must be listed in /opt/$APP/remove (see STEP 2).
 

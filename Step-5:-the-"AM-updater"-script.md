@@ -1,4 +1,4 @@
-`AM-updater` is a script needed by the `-u` option to update in bulk all the programs (`am -u`) or one by one (`am -u $your-app`), and substantially it is the copy of the STEP 4 of this guide (in the case of non-updatable programs) but with instructions to check a new version of a program.
+`AM-updater` is a script needed by the `-u` option to update in bulk all the programs (`am -u`) or one by one (`am -u $your-app`), and substantially it is the copy of the STEP 3 of this guide (in the case of non-updatable programs) but with instructions to check a new version of a program.
 To made your main script creating the AM-script, replace the word `UPDATER` from ONLY ONE of the following functions:
 
     echo 'UPDATER'' >> /opt/$APP/AM-updater

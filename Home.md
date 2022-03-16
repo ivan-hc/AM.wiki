@@ -4,7 +4,7 @@ Here I will try to explain the [installation script](https://github.com/ivan-hc/
 
 Each script is written exclusively for "AM" (and is structured in such a way that even "[AppMan](https://github.com/ivan-hc/AppMan)", the non-root version of "AM", can modify it to manage programs locally).
 
-#### We can divide the stages of an installation's process as follows:
+We can divide the stages of an installation's process as follows:
 
 1. Creating the main folder of the program in /opt, as already suggested by the [Linux Standard Base](https://tldp.org/LDP/Linux-Filesystem-Hierarchy/html/opt.html) (LSB);
 2. Creating a script named "remove", needed to uninstall averything (this must be the first one to be created, in order to quickly resolve any aborted/brocken installations using the `-r` option);

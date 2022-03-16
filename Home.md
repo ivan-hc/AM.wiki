@@ -26,9 +26,6 @@ Where $PROGRAM is the name of the program you want to create a script for. The c
 
 If you open the script, you can read some uppercased parts that you must replace manually (ICON, LAUNCHER, URL...).
 
-# Index of this wiki
 Keep reading to understand how each script works and how you can write one from scratch.
 
-You can use the index to navigate all pages of this wiki.
-
-Enjoy the reading!
+You can use the index to navigate all pages of this wiki. Enjoy the reading!

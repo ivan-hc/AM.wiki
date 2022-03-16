@@ -17,6 +17,7 @@ We can divide the stages of an installation's process as follows:
 
 The most difficult step to overcome is certainly the number "4", given the great variety of methods in which authors distribute their software, while all the other steps are much easier to overcome.
 
+# How to download a template
 Some "templates" are already available [here](https://github.com/ivan-hc/AM-Application-Manager/tree/main/templates) or by downloading them using the `-t` option, this way:
 
     am -t $PROGRAM
@@ -24,7 +25,6 @@ Some "templates" are already available [here](https://github.com/ivan-hc/AM-Appl
 Where $PROGRAM is the name of the program you want to create a script for. The command will generate a script named $PROGRAM.AM (I wrote the availability of a ".AM" extension to prevent overwriting of files on your desktop with the same name of the script you want write, you can safelly remove it).
 
 If you open the script, you can read some uppercased parts that you must replace manually (ICON, LAUNCHER, URL...).
-
 
 Keep reading to understand how each script works and how you can write one from scratch.
 

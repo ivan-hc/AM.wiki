@@ -29,7 +29,7 @@ If you open the script, you can read some uppercased parts that you must replace
 # Index of this wiki
 Keep reading to understand how each script works and how you can write one from scratch.
 
-You can use the index here, on the side, to navigate all pages of this wiki.
+You can use the index to navigate all pages of this wiki.
 
 * [Home](https://github.com/ivan-hc/AM-Application-Manager/wiki)
 * [Step 1: create the main directory](https://github.com/ivan-hc/AM-Application-Manager/wiki/Step-1:-create-the-main-directory)

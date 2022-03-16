@@ -2,7 +2,7 @@ Welcome to the AM-application-manager wiki!
 
 Here I will try to explain the [installation script](https://github.com/ivan-hc/AM-Application-Manager/tree/main/programs)'s workflow for a program to be better managed by "AM", trying to use a language that is as simple and elementary as possible.
 
-# How an "AM" installation script works
+# How an installation script works
 Each script is written exclusively for "AM" (and is structured in such a way that even "[AppMan](https://github.com/ivan-hc/AppMan)", the non-root version of "AM", can modify it to manage programs locally).
 
 We can divide the stages of an installation's process as follows:

@@ -11,11 +11,11 @@ We can divide the stages of an installation's process as follows:
 2. Creating a script named "remove", needed to uninstall averything (this must be the first one to be created, in order to quickly resolve any aborted/brocken installations using the `-r` option);
 3. Download and/or compile the program (this operation varies depending on how the program is distributed);
 4. Creating a link in `$PATH` (usually `/usr/local/bin`, but also `/usr/bin`, `/usr/games` or `/usr/local/games`);
-5. Creating a script named "AM-updater", which is a kind of "copy" of step "4" (see above) that may include options to recognize newer versions of the program. NOTE that if you intend to create a script for the fixed version of a program, you can also skip this step;
+5. Creating a script named "AM-updater", which is a kind of "copy" of step "3" (see above) that may include options to recognize newer versions of the program. NOTE that if you intend to create a script for the fixed version of a program, you can also skip this step;
 6. Create a launcher and download an icon. Note that if you intend to create a script for a command line utility, you can also skip this step;
 7. Change the permissions in the program folder, so you can use the update function (step 5) without using "sudo" privileges.
 
-The most difficult step to overcome is certainly the number "4", given the great variety of methods in which authors distribute their software, while all the other steps are much easier to overcome.
+The most difficult step to overcome is certainly the number "3", given the great variety of methods in which authors distribute their software, while all the other steps are much easier to overcome.
 
 # How to download a template
 Some "templates" are already available [here](https://github.com/ivan-hc/AM-Application-Manager/tree/main/templates) or by downloading them using the `-t` option, this way:

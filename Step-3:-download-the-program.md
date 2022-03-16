@@ -1,4 +1,3 @@
-#### Work safely
 For any operation, for example building a file or replacing an existing one during an update, it is a good practice to create a temporary folder "/tmp" where you can perform all operations, then:
 
     mkdir tmp

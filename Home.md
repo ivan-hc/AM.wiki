@@ -13,3 +13,7 @@ We can divide the stages of an installation's process as follows:
 5. Creating a script named "AM-updater", which is a kind of "copy" of step "4" (see above) that may include options to recognize newer versions of the program. NOTE that if you intend to create a script for the fixed version of a program, you can also skip this step;
 6. Create a launcher and download an icon. Note that if you intend to create a script for a command line utility, you can also skip this step;
 7. Change the permissions in the program folder, so you can use the update function (step 5) without using "sudo" privileges.
+
+The most difficult step to overcome is certainly the number "4", given the great variety of methods in which authors distribute their software, while all the other steps are much easier to overcome.
+
+You can use the index here, on the side, to navigate all pages of this wiki. Enjoy the reading. 

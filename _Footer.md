@@ -1,3 +1,5 @@
+# Index
+
 * [Home](https://github.com/ivan-hc/AM-Application-Manager/wiki)
 * [Step 1: create the main directory](https://github.com/ivan-hc/AM-Application-Manager/wiki/Step-1:-create-the-main-directory)
 * [Step 2: create the "remove" script](https://github.com/ivan-hc/AM-Application-Manager/wiki/Step-2:-create-the-%22remove%22-script)

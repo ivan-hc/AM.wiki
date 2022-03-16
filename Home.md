@@ -2,6 +2,7 @@ Welcome to the AM-application-manager wiki!
 
 Here I will try to explain the [installation script](https://github.com/ivan-hc/AM-Application-Manager/tree/main/programs)'s workflow for a program to be better managed by "AM", trying to use a language that is as simple and elementary as possible.
 
+# How an "AM" installation script works
 Each script is written exclusively for "AM" (and is structured in such a way that even "[AppMan](https://github.com/ivan-hc/AppMan)", the non-root version of "AM", can modify it to manage programs locally).
 
 We can divide the stages of an installation's process as follows:
@@ -16,4 +17,17 @@ We can divide the stages of an installation's process as follows:
 
 The most difficult step to overcome is certainly the number "4", given the great variety of methods in which authors distribute their software, while all the other steps are much easier to overcome.
 
-You can use the index here, on the side, to navigate all pages of this wiki. Enjoy the reading. 
+Some "templates" are already available [here](https://github.com/ivan-hc/AM-Application-Manager/tree/main/templates) or by downloading them using the `-t` option, this way:
+
+    am -t $PROGRAM
+
+Where $PROGRAM is the name of the program you want to create a script for. The command will generate a script named $PROGRAM.AM (I wrote the availability of a ".AM" extension to prevent overwriting of files on your desktop with the same name of the script you want write, you can safelly remove it).
+
+If you open the script, you can read some uppercased parts that you must replace manually (ICON, LAUNCHER, URL...).
+
+
+Keep reading to understand how each script works and how you can write one from scratch.
+
+You can use the index here, on the side, to navigate all pages of this wiki.
+
+Enjoy the reading!
